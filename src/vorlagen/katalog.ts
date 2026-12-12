@@ -162,7 +162,7 @@ const BEISPIEL_FZ_LISTE = (): Record<string, unknown> => {
  * Struktur wie die Antwort von /portal/veranstaltung/:id/tnliste (felder=voll)
  * bzw. TN_LIST_QUERY in EC-Verwaltung/src/tnList.ts, inklusive der Felder,
  * die der Client vor dem Fuellen ergaenzt (id, empty, m, w, older27, betreuer,
- * vOrtLocation). Gemeinsam fuer alle fuenf TN-Listen.
+ * vOrtLocation). Gemeinsam fuer alle TN-Listen.
  */
 const BEISPIEL_TNLISTE = (): Record<string, unknown> => {
   const anmeldung = (
@@ -305,7 +305,8 @@ export const TNLISTEN: { name: string; label: string }[] = [
   { name: 'leiter', label: 'Leiter' },
   { name: 'mitarbeiter', label: 'Mitarbeiter' },
   { name: 'zuschuesse', label: 'Zuschüsse' },
-  { name: 'spezialMA', label: 'Spezial MA Tag' }
+  { name: 'spezialMA', label: 'Spezial MA Tag' },
+  { name: 'kasse', label: 'Kasse' }
 ]
 
 export const KATALOG: KatalogEintrag[] = [

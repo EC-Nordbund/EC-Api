@@ -5,7 +5,7 @@ import { ladeVorlage as ladeDateivorlage } from '../vorlagen/store'
 /**
  * Ausliefern der TN-Listen-Vorlagen fuers Portal.
  *
- * Die fuenf xlsx sind seit 09/2026 Dateivorlagen (`tnliste.<name>`): sie
+ * Die TN-Listen-xlsx sind seit 09/2026 Dateivorlagen (`tnliste.<name>`): sie
  * liegen in der Datenbank, sobald jemand sie in EC-Verwaltung hochgeladen
  * hat, sonst kommen sie aus ./templates. Verwaltung und Portal lesen
  * dieselbe Quelle -- die Vorlagen existieren damit genau einmal. Das Rendern
